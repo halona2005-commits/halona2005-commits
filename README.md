@@ -62,12 +62,11 @@ Managed logistics, communication, and team coordination
 
 🎓 Education
 
-🎓 BE in Computer Science Engineering
-  Sai Vidya Institute of Technology (Currently Pursuing)
+BE in Computer Science Engineering at Sai Vidya Institute of Technology (Currently Pursuing)
   
-🎓 Pre-University – St Claret Pre University College 
+Pre-University – St Claret Pre University College 
 
-🎓Secondary – Stella Maris Eng HR Pry School
+Secondary – Stella Maris Eng HR Pry School
 
 🌐 Connect With Me
 
