@@ -26,7 +26,7 @@ I enjoy solving real-world problems through technology and continuously learning
 
 🔹 Learning Style Detection System
 
-🔗[ https://github.com/Haripriya-clou/gemini-project](https://github.com/Haripriya-clou/Learning_Style_Detection)
+🔗[ https://github.com/Haripriya-clou/Learning_Style_Detection](https://github.com/Haripriya-clou/Learning_Style_Detection)
 * Machine Learning project to analyze and identify student learning patterns
 * Uses classification techniques to improve personalized learning
 
