@@ -11,14 +11,12 @@ I enjoy solving real-world problems through technology and continuously learning
 
 🔹ZeroNetControl
 
-🔗 https://github.com/halona2005-commits/zeronetcontrol
 * Led the development of an **internet-independent remote mobile access system**
 * Focused on network-level communication and control
 * Demonstrates leadership and system design skills
 
 🔹 Gemini AI Project (Team Project)
 
-🔗 https://github.com/Haripriya-clou/gemini-project
 * Collaborative project based on **AI / Generative AI concepts**
 * Explores practical implementation using modern AI tools
 * Contributed as a team member in development and integration
@@ -26,7 +24,6 @@ I enjoy solving real-world problems through technology and continuously learning
 
 🔹 Learning Style Detection System
 
-🔗[ https://github.com/Haripriya-clou/Learning_Style_Detection](https://github.com/Haripriya-clou/Learning_Style_Detection)
 * Machine Learning project to analyze and identify student learning patterns
 * Uses classification techniques to improve personalized learning
 
