@@ -7,26 +7,6 @@
 I am a passionate Computer Science student at Sai Vidya Institute of Technology, with a strong interest in **Artificial Intelligence, Machine Learning, and Software Development
 I enjoy solving real-world problems through technology and continuously learning new tools and concepts. I am driven by **creativity, problem-solving, and building meaningful software solutions**.
 
-🚀 Projects
-
-🔹ZeroNetControl
-
-* Led the development of an **internet-independent remote mobile access system**
-* Focused on network-level communication and control
-* Demonstrates leadership and system design skills
-
-🔹 Gemini AI Project (Team Project)
-
-* Collaborative project based on **AI / Generative AI concepts**
-* Explores practical implementation using modern AI tools
-* Contributed as a team member in development and integration
-* Inspired by technologies similar to Google Gemini, which are designed for advanced multimodal AI applications ([GitHub][1])
-
-🔹 Learning Style Detection System
-
-* Machine Learning project to analyze and identify student learning patterns
-* Uses classification techniques to improve personalized learning
-
 🛠️ Skills
 💻 Technical Skills
 * Python
@@ -45,18 +25,7 @@ I enjoy solving real-world problems through technology and continuously learning
 * Team Coordination
 * Time Management
 * Organization
-
-🏆 Achievements & Experience
-
-* 🥉 3rd Prize – Webcraft Event (Tech Fest)
-* 🥉 3rd Prize – Mini Project Expo
-* 🎯 Participated in Neural Quest – CUEST 2.0
-* 🧠 Generative AI Workshop (NxtWave)
-
-👩‍💼 Leadership
-Hackathon Team Coordinator (CSE Department)
-Managed logistics, communication, and team coordination
-
+  
 🎓 Education
 
 BE in Computer Science Engineering at Sai Vidya Institute of Technology (Currently Pursuing)
